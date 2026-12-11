@@ -7,6 +7,13 @@ This independent computational research project investigates the reproducibility
 
 It constitutes a partial methodological reproduction and computational feasibility study, rather than a validated segmentation model or a full reproduction of the original 3D experiment.
 
+
+## Complete Project Report
+
+**[View the complete project report (MRIfinal.pdf)](./MRIfinal.pdf)**
+
+The complete report contains the Python implementation, computational methodology, experimental outputs, quality-control analyses, training logs, additional visualisations, conclusions and methodological limitations.
+
 ## Objectives
 
 - Establish a patient-level HCC cohort and audit MRI availability.
@@ -200,11 +207,6 @@ Estimates exclude preprocessing, validation, checkpointing and other overhead, a
 - Matplotlib
 - Jupyter Notebook
 
-## Complete Project Report
-
-**[View the complete project report (MRIfinal.pdf)](./MRIfinal.pdf)**
-
-The complete report contains the Python implementation, computational methodology, experimental outputs, quality-control analyses, training logs, additional visualisations, conclusions and methodological limitations.
 
 ## Data Availability and Attribution
 
